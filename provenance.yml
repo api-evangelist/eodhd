@@ -11,6 +11,15 @@ artifacts:
   authentication/eodhd-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  capabilities/eodhd-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/eodhd-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -41,8 +50,14 @@ artifacts:
   conventions/eodhd-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/eodhd-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/eodhd-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/eodhd-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/eodhd-problem-types.yml:
     method: derived
@@ -57,6 +72,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -74,7 +92,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -138,6 +156,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/eodhd-lifecycle.yml:
@@ -262,6 +283,9 @@ artifacts:
   postman/eodhd-financial-data.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  privacy/eodhd-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/eodhd-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
@@ -321,6 +345,9 @@ artifacts:
     evidence: no authorship recorded
   sla/eodhd-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/eodhd-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   well-known/eodhd-mcp-oauth-authorization-server.json:
     method: unknown
