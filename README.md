@@ -140,19 +140,26 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Eodhd Agentic Access](https://apis.io/agentic-access/eodhd/eodhd-agentic-access/)
+- [EODHD Agentic Access](https://apis.io/agentic-access/eodhd/eodhd-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (2)
 
 The data models the API reads and writes.
 
+- [EodBar](https://apis.io/schemas/eodhd/eodhd-eod-bar/)
 - [EodBar](https://apis.io/schemas/eodhd/eodhd-eodbar/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Eodhd Structure](https://apis.io/json-structure/eodhd/eodhd-structure/)
+- [EODHD Structure](https://apis.io/json-structure/eodhd/eodhd-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Eodhd Context](https://apis.io/jsonld/eodhd/eodhd-context/)
 
 #### Collections (5)
 
@@ -164,55 +171,81 @@ Postman and Open Collection request collections.
 - [EODHD End-Of-Day Historical Data Eod API](https://apis.io/collections/eodhd/postman-eodhd-eod-api/)
 - [EODHD Financial Data API](https://apis.io/collections/eodhd/postman-eodhd-financial-data/)
 
-#### Overlays (2)
+#### Overlays (28)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Eodhd Eod Api Overlay](https://apis.io/overlays/eodhd/eodhd-eod-api-overlay/)
-- [Eodhd Financial Data Overlay](https://apis.io/overlays/eodhd/eodhd-financial-data-overlay/)
+- [EODHD Calendar Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-calendar-api-phrasing-overlay/)
+- [EODHD Cboe Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-cboe-api-phrasing-overlay/)
+- [EODHD Corporate Actions Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-corporate-actions-api-phrasing-overlay/)
+- [EODHD Credit Sovereign Risk Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-credit-sovereign-risk-api-phrasing-overlay/)
+- [EODHD Dividends Splits Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-dividends-splits-api-phrasing-overlay/)
+- [EODHD Economic Data Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-economic-data-api-phrasing-overlay/)
+- [EODHD End Of Day Data Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-end-of-day-data-api-phrasing-overlay/)
+- [EODHD Eod Api Overlay](https://apis.io/overlays/eodhd/eodhd-eod-api-overlay/)
+- [EODHD Eod Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-eod-api-phrasing-overlay/)
+- [EODHD Esg Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-esg-api-phrasing-overlay/)
+- [EODHD Exchanges Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-exchanges-api-phrasing-overlay/)
+- [EODHD Financial Data Overlay](https://apis.io/overlays/eodhd/eodhd-financial-data-overlay/)
+- [EODHD Fundamentals Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-fundamentals-api-phrasing-overlay/)
+- [EODHD Indices Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-indices-api-phrasing-overlay/)
+- [EODHD Interest Rates Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-interest-rates-api-phrasing-overlay/)
+- [EODHD Intraday Data Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-intraday-data-api-phrasing-overlay/)
+- [EODHD Investment Analytics Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-investment-analytics-api-phrasing-overlay/)
+- [EODHD Live Delayed Data Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-live-delayed-data-api-phrasing-overlay/)
+- [EODHD Logos Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-logos-api-phrasing-overlay/)
+- [EODHD Market Data Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-market-data-api-phrasing-overlay/)
+- [EODHD News Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-news-api-phrasing-overlay/)
+- [EODHD Options Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-options-api-phrasing-overlay/)
+- [EODHD Sanctions Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-sanctions-api-phrasing-overlay/)
+- [EODHD Screening Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-screening-api-phrasing-overlay/)
+- [EODHD Technical Api Phrasing Overlay](https://apis.io/overlays/eodhd/eodhd-technical-api-phrasing-overlay/)
+- …and 3 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [EODHD — jsonschema rules](https://apis.io/rules/eodhd/eodhd-jsonschema-spectral-rules/)
+- [EODHD API Rules](https://apis.io/rules/eodhd/eodhd-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Eodhd Authentication](https://apis.io/security/eodhd/eodhd-authentication/)
-- [Eodhd Domain Security](https://apis.io/security/eodhd/eodhd-domain-security/)
+- [EODHD Authentication](https://apis.io/security/eodhd/eodhd-authentication/)
+- [EODHD Domain Security](https://apis.io/security/eodhd/eodhd-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Eodhd Scopes](https://apis.io/scopes/eodhd/eodhd-scopes/)
+- [EODHD Scopes](https://apis.io/scopes/eodhd/eodhd-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Eodhd Plans Pricing](https://apis.io/plans/eodhd/eodhd-plans-pricing/)
+- [EODHD Plans Pricing](https://apis.io/plans/eodhd/eodhd-plans-pricing/)
+- [EODHD Price Estimates](https://apis.io/plans/eodhd/eodhd-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Eodhd Rate Limits](https://apis.io/rate-limits/eodhd/eodhd-rate-limits/)
+- [EODHD Rate Limits](https://apis.io/rate-limits/eodhd/eodhd-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Eodhd Finops](https://apis.io/finops/eodhd/eodhd-finops/)
+- [EODHD Finops](https://apis.io/finops/eodhd/eodhd-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://eodhd.com/)
+- [Website](https://eodhd.com)
 - [Documentation](https://eodhd.com/financial-apis/)
 - [Getting started](https://eodhd.com/financial-apis)
 - [API reference](https://eodhd.com/docs)
@@ -226,18 +259,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.9** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 56.5 |
+| Contract quality | 61.3 |
 | Contract governance | 14.4 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 83.3 |
-| Access clarity | 52.6 |
+| Access clarity | 80.9 |
 
-**Agent readiness 58.3** — agent-ready (gated down from agent-native)
+**Agent readiness 53.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -250,20 +283,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
+| Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 38.0** — Securities & Market Data
+**Regulatory alignment 32.4** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eodhd/](https://apis.io/providers/eodhd/).
 
